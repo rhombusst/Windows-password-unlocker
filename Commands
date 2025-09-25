@@ -1,0 +1,13 @@
+1.press shift and restart your computer 
+2.Open cmd
+3.Type these commands:
+C:
+cd windows
+cd system32
+Ren utilman.exe utilman1.exe
+Ren cmd.exe utilman.exe
+Go back and then click continue 
+now pc will restart 
+in password page u see near shut down there is a new button 
+click the button
+then type control userpasswords2
